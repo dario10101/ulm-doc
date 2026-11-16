@@ -96,7 +96,7 @@ SECTION_TYPES = {
 
 | Tipo | Campos |
 |---|---|
-| `home` | `headline`, `intro` (markdown corto), `highlights[]` (≤12: `{kind: project\|product\|link, title, description, image_url?, url?}`), `cta?` `{label, url}` |
+| `home` | `headline`, `intro` (markdown corto), `highlights[]` (≤12: `{kind: project\|product\|link, title, description, image_url?, url?}`). `cta` eliminado en v2: lo reemplazan los links de la seccion ([PLAN-BLOG-LINKS.md](./PLAN-BLOG-LINKS.md), L2) |
 | `about` | `photo_url?`, `bio` (markdown), `interests[]`, `links[]` `{label, url}` |
 | `professional` | `headline`, `summary` (markdown), `experience[]` `{company, role, start, end?, description}`, `education[]`, `skills[]`, `certifications[]`, `links[]` (LinkedIn, GitHub, CV) |
 | `collection` | `intro` (markdown corto), `layout` (`list`\|`cards`), `sort` (`date_desc`\|`manual`\|`title`) |
