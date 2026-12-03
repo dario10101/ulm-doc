@@ -10,4 +10,4 @@ Los ids `D*` vienen del plan de deuda original ([PLAN-DEUDA-TECNICA-2026-09.md](
 | T6 | Baja | `POINTS_BY_IMPORTANCE` en `app/schemas/` siendo regla de negocio. |
 | T7 | Baja | Router `dummy` montado en la app real. |
 | T8 | Baja | `fn_user_subcategories.type` redundante (no se valida): decidir si se elimina. |
-| T9 | Baja | Fase 4 del blog: CSP, rate limit, cache de Cloudflare con purga. Ver [PLAN-BLOG.md](../plans/PLAN-BLOG.md). |
+| T9 | Baja | Fase 4 del blog: CSP, rate limit, cache de Cloudflare con purga. Ver [PLAN-BLOG.md](./functionalities/PLAN-BLOG.md). |

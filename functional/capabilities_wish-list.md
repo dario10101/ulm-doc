@@ -6,8 +6,8 @@
 
 | id | Pendiente | Por que |
 |---|---|---|
-| F2 | **Control transversal de gasto de tokens** | La base existe (`ai_usage_events`), pero `/ai/ask` no registra consumo y no hay tope por usuario. Con ~5-10 USD de creditos, es prerequisito para dar permisos de IA a otros. |
-| F3 | **Decidir que hacer con el Dashboard** | Es la pagina de aterrizaje y es 100% mock (D15). Igual Study & review y Help. Opciones: conectarla (resumen del dia: checklist, gasto del mes, peso) o quitarla del menu. |
+| F2 | **Control transversal de gasto de tokens** | La base existe (`ai_usage_events`), pero `/ai/ask` no registra consumo y no hay tope por usuario (English y la interpretacion del pulso del dashboard registran, sin tope). Con ~5-10 USD de creditos. **Decision (2026-11-16): bloqueante para liberar la app a cualquier usuario** (no solo para dar permisos de IA). Plan: [PLAN-AI-CREDITS.md](../plans/PLAN-AI-CREDITS.md). |
+| F3 | **Decidir que hacer con Study & review y Help** | Son mock (D15). El Dashboard ya tiene plan: [PLAN-DASHBOARD.md](../technical/functionalities/PLAN-DASHBOARD.md); Study & review: [PLAN-NOTES.md](../plans/PLAN-NOTES.md). |
 | F4 | Tareas de calendario ocultas en silencio al deshabilitar su categoria (D10) | Perdida de visibilidad de datos sin aviso. |
 | F5 | Cambiar zona horaria del usuario (D19) | Decision de producto: preservar hora de pared o instante. |
 | F6 | `FilterPanel` con etiquetas que no filtran (D15) | UI que miente. |
@@ -16,9 +16,5 @@
 
 | Idea | Nota critica |
 |---|---|
-| Asistente para estudiar cualquier tema, personalizado | Reusar el patron de English (banco + memoria en base + LLM minimo). Unir con la siguiente: el material natural son mis propios `.md`. |
-| Panel para repasar mis `.md` de notas | Ya existe el mock "Study & review". Con repeticion espaciada (FSRS) sobre tarjetas generadas de las notas; las notas viven en `ulm-repository` o en `blg_entities`, decidir cual. |
-| MCP server para registrar desde Claude | Es la "fase 2 = agente" del modulo IA expuesta afuera: mismas funciones de service como tools (registrar gasto, peso, tarea). Requiere OAuth en el servidor MCP para conectarlo a claude.ai. Investigar antes de planear. |
-| MFA | Con login solo por Google, el MFA ya lo da Google. Solo tiene sentido si se agrega login con contraseña. Prioridad baja. |
 | Insights IA por dominio (`<dominio>.ai`) | Roadmap acordado: 5-10 botones deterministas (agregados -> 1 llamada LLM), luego agente con tool calling. El permiso existe, la funcionalidad no. |
-| Trabajo futuro de English y blog | Listado en la seccion 14 de [ENGLISH-TEACHER-PLAN.md](../plans/ENGLISH-TEACHER-PLAN.md) y "Despues" en [PLAN-BLOG.md](../plans/PLAN-BLOG.md). No se duplica aqui. |
+| Trabajo futuro de English y blog | Listado en "Siguientes pasos" de [ENGLISH-TEACHER-PLAN.md](../technical/functionalities/ENGLISH-TEACHER-PLAN.md) y en "Siguientes pasos" de [PLAN-BLOG.md](../technical/functionalities/PLAN-BLOG.md). No se duplica aqui. |

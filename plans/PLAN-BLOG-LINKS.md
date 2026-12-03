@@ -1,7 +1,7 @@
 # ULM - Plan de links personalizados del blog
 
 Ultima actualizacion: 2026-11-16 (**fases 1-5 hechas, sin commitear**; falta la verificacion manual en el navegador)
-Extension del modulo blog ([PLAN-BLOG.md](./PLAN-BLOG.md)): catalogo de links del usuario (redes, contacto, ventas), ubicados por seccion en medio de la pagina y en el pie, mas ajustes de UI del admin y del sitio publico.
+Extension del modulo blog ([PLAN-BLOG.md](../technical/functionalities/PLAN-BLOG.md)): catalogo de links del usuario (redes, contacto, ventas), ubicados por seccion en medio de la pagina y en el pie, mas ajustes de UI del admin y del sitio publico.
 
 ---
 
