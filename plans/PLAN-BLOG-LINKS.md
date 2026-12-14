@@ -1,6 +1,6 @@
 # ULM - Plan de links personalizados del blog
 
-Ultima actualizacion: 2026-11-16 (**fases 1-5 hechas, sin commitear**; falta la verificacion manual en el navegador)
+Ultima actualizacion: 2026-12-14 (**fases 1-5 hechas y commiteadas**; falta la verificacion manual en el navegador)
 Extension del modulo blog ([PLAN-BLOG.md](../technical/functionalities/PLAN-BLOG.md)): catalogo de links del usuario (redes, contacto, ventas), ubicados por seccion en medio de la pagina y en el pie, mas ajustes de UI del admin y del sitio publico.
 
 ---
@@ -155,19 +155,19 @@ Son pocos links (≤90), siempre se leen juntos. `home` sube a `schema_version` 
 
 | Plantilla | Donde |
 |---|---|
-| Inicio | debajo del boton `cta` ("Escríbeme"), en la misma franja |
-| Sobre mi | donde hoy esta el bloque "Enlaces" (lo reemplaza, ver P2) |
+| Inicio | debajo de la introduccion (el `cta` "Escríbeme" se elimino, L2) |
+| Sobre mi | despues de la biografia (los `links[]` y certificaciones propios se mantienen) |
 | Perfil profesional | debajo del resumen, antes de la experiencia |
 | Coleccion | debajo de la introduccion |
 
-Diseño: botones con borde (como los de "Enlaces" actuales), icono de la marca + nombre, en fila que se parte en varias lineas. En el pie: solo iconos, con `aria-label` y `title` con el nombre (sin texto visible, un lector de pantalla necesita el nombre).
+Diseño: agrupados por categoria con su titulo, separados por una linea vertical del color del texto. En medio: icono + nombre, sin borde (solo fondo al pasar el mouse), en fila que se parte en varias lineas. Al final: solo iconos, centrados, con `aria-label` y `title` con el nombre (sin texto visible, un lector de pantalla necesita el nombre). Iconos en el color de la marca; las marcas negras (o casi) usan el color del texto para verse en tema oscuro.
 
 ### 5.4 UI
 
 - **Componente `CollapsibleCard`** (`BaseCard` + encabezado con boton `aria-expanded`), usado en todos los bloques de `/admin/blog` y del editor de seccion. Las secciones nuevas que se agreguen usan el mismo componente.
-- `/admin/blog`: bloque nuevo **Links** (agregar con selector de tipo, editar, borrar, ordenar) y, si P1 = global, bloque **Footer links**.
-- Editor de seccion: bloque nuevo **Links** con las subsecciones "In the page" y "Footer" (si P1 = por seccion), cada una con la lista de links globales: checkbox de habilitar + flechas de orden (`MoveButtons`, ya existe).
-- Sitio publico: encabezado **fijo** (`sticky top-0`, fondo opaco y `z-index`, en todos los templates). Pie mas compacto: iconos de contacto y debajo "Unified Life Manager" en letra mas chica.
+- `/admin/blog`: bloque nuevo **Links** (agregar con selector de tipo, editar, borrar).
+- Editor de seccion: bloque nuevo **Links** con dos ubicaciones, "en medio" y "al final" de la plantilla, cada una con la lista de links globales: checkbox de habilitar + flechas de orden dentro de la categoria (`MoveButtons`). Opt-in: un link nuevo llega deshabilitado.
+- Sitio publico: encabezado **fijo** (`sticky top-0`, fondo opaco y `z-index`, en todos los templates). Pie global mas compacto y sin links (los "al final" son parte de la plantilla, antes del pie).
 
 ---
 
