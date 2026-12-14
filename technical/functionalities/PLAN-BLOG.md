@@ -1,6 +1,6 @@
 # ULM - Blog multiusuario
 
-Estado: fases 1-3 implementadas (backend, lectura publica, UI de gestion). Falta la prueba manual en el navegador de la UI de gestion y la fase 4 (endurecimiento). Extension de links: [PLAN-BLOG-LINKS.md](../../plans/PLAN-BLOG-LINKS.md).
+Estado: fases 1-3 implementadas (backend, lectura publica, UI de gestion). Falta la prueba manual en el navegador de la UI de gestion y la fase 4 (endurecimiento). Extension de links: [PLAN-BLOG-LINKS.md](../../plans/done/PLAN-BLOG-LINKS.md).
 
 ## Resumen
 

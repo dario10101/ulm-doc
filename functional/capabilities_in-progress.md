@@ -3,7 +3,6 @@
 Lista corta. El detalle vive en el plan enlazado; al terminar, el item pasa a [capabilities_done.md](./capabilities_done.md).
 
 - **Blog**: fases 1-3 hechas; falta prueba manual en navegador de la UI de gestion y fase 4 (endurecimiento). [PLAN-BLOG.md](../technical/functionalities/PLAN-BLOG.md)
-- **Links personalizados del blog**: fases 1-5 hechas; falta prueba manual en navegador. [PLAN-BLOG-LINKS.md](../plans/PLAN-BLOG-LINKS.md)
 - **Imagenes propias (blog)**: propuesta escrita, sin empezar; falta elegir opcion (recomendada: R2). [PLAN-IMAGES.md](../plans/PLAN-IMAGES.md)
 - **English**: fases 1-6 hechas; falta prueba completa en navegador (banco real, microfono). [ENGLISH-TEACHER-PLAN.md](../technical/functionalities/ENGLISH-TEACHER-PLAN.md)
 - **Quick access (dashboard)**: fases 1-4 hechas (Today, Weekly pulse, interpretacion IA); falta prueba manual en navegador. [PLAN-DASHBOARD.md](../technical/functionalities/PLAN-DASHBOARD.md)

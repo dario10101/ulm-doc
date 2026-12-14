@@ -1,7 +1,7 @@
 # ULM - Plan de links personalizados del blog
 
-Ultima actualizacion: 2026-12-14 (**fases 1-5 hechas y commiteadas**; falta la verificacion manual en el navegador)
-Extension del modulo blog ([PLAN-BLOG.md](../technical/functionalities/PLAN-BLOG.md)): catalogo de links del usuario (redes, contacto, ventas), ubicados por seccion en medio de la pagina y en el pie, mas ajustes de UI del admin y del sitio publico.
+Ultima actualizacion: 2026-12-14 (**terminado**: fases 1-5 hechas y verificadas a mano en el navegador)
+Extension del modulo blog ([PLAN-BLOG.md](../../technical/functionalities/PLAN-BLOG.md)): catalogo de links del usuario (redes, contacto, ventas), ubicados por seccion en medio de la pagina y en el pie, mas ajustes de UI del admin y del sitio publico.
 
 ---
 
@@ -181,7 +181,7 @@ Diseño: agrupados por categoria con su titulo, separados por una linea vertical
 | 4. Publico | `BlogLinkList` (en medio por plantilla, al final en `BlogSectionPage`), `LinkTypeIcon` con `simple-icons` | ✅ |
 | 5. Datos de prueba | `seed_blog.py`: 19 links (uno por tipo, dos correos) para `rubendorado`; modo `--links` que no borra nada | ✅ |
 
-Verificacion 2026-11-16: `pytest` 638 verde, `ruff` limpio; `vitest` 371 verde, `vue-tsc`, `eslint` y `vite build` OK. Base local cargada con `python -m scripts.seed_blog --links` (no se uso `--reset`: el blog local tenia cambios manuales). ⏳ Falta la verificacion manual en el navegador.
+Verificacion 2026-11-16: `pytest` 638 verde, `ruff` limpio; `vitest` 371 verde, `vue-tsc`, `eslint` y `vite build` OK. Base local cargada con `python -m scripts.seed_blog --links` (no se uso `--reset`: el blog local tenia cambios manuales). Verificacion manual en el navegador: OK (2026-12-14).
 
 Iconos (L7): `simple-icons` 16 no trae LinkedIn, Mercado Libre ni Amazon; usan `Briefcase`, `ShoppingBag` y `ShoppingCart` de lucide.
 

@@ -54,6 +54,7 @@ Ultima revision: 2026-10-29. Solo lo que funciona end-to-end (backend + UI). Lo 
 |---|---|---|
 | Blog publico por usuario en `/blog/<username>`: secciones por tipo, colecciones de `.md`, cache ETag | Alta | Ver [PLAN-BLOG.md](../technical/functionalities/PLAN-BLOG.md) |
 | Admin del blog: secciones, formularios por plantilla, subir/publicar/mover `.md` | Alta | |
+| Links del blog (18 tipos: contacto, redes, tiendas, apoyo, web) por seccion, en medio y al final, agrupados por categoria; correo y telefono ofuscados | Alta | Ver [PLAN-BLOG-LINKS.md](../plans/done/PLAN-BLOG-LINKS.md) |
 | English: banco compartido de palabras (CEFR), practica vocab -> listening -> writing -> speaking, feedback LLM on demand, sugerencia de nivel | Alta | Ver [ENGLISH-TEACHER-PLAN.md](../technical/functionalities/ENGLISH-TEACHER-PLAN.md) |
 | Chat IA suelto (`/ai/ask`, sin historial ni datos del usuario) | Alta | Poco valor hoy; base para insights |
 
