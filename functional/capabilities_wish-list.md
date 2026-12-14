@@ -11,6 +11,7 @@
 | F4 | Tareas de calendario ocultas en silencio al deshabilitar su categoria (D10) | Perdida de visibilidad de datos sin aviso. |
 | F5 | Cambiar zona horaria del usuario (D19) | Decision de producto: preservar hora de pared o instante. |
 | F6 | `FilterPanel` con etiquetas que no filtran (D15) | UI que miente. |
+| F7 | Escala vertical del grafico de tendencia de peso configurable por usuario | Hoy fija en 60-80 kg (`Y_DOMAIN` en `WeightTrendPage.vue`); pesos fuera del rango se recortan al borde. Hacerla un parametro de usuario (o derivarla de sus datos). |
 
 ## Ideas
 
