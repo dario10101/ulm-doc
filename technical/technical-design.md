@@ -34,7 +34,7 @@ ulm-web (Vue SPA) --/api--> ulm-core (FastAPI) --> PostgreSQL
 
 - **Transaccion**: una por request, commit solo en `get_db`. Los repositories hacen `flush()`, nunca `commit()`.
 - **Multiusuario**: todo repository recibe `*, user_id`; un recurso ajeno responde 404 (no 403). Tablas hijas: FK compuesta o validacion en service + test A/B.
-- **Auth**: Google OIDC + PKCE, sesion en cookie httpOnly (token hasheado en `user_sessions`). Routers en `PRIVATE_ROUTERS`/`PUBLIC_ROUTERS`; tests fallan si una ruta queda sin sesion o sin permiso. Decisiones en [PLAN-AUTH.md](./functionalities/PLAN-AUTH.md).
+- **Auth**: Google OIDC + PKCE, sesion en cookie httpOnly (token hasheado en `user_sessions`). Routers en `PRIVATE_ROUTERS`/`PUBLIC_ROUTERS`; tests fallan si una ruta queda sin sesion o sin permiso. Decisiones en [PLAN-AUTH.md](./functionalities/PLAN-AUTH.md). Acciones sensibles (crear un token personal) exigen **step-up con passkey** en la sesion (Google no permite forzar re-autenticacion). Los **tokens personales** (`user_api_tokens`, hash SHA-256) solo los valida el servidor MCP: la API REST acepta unicamente la cookie. Ver [PLAN-MCP.md](../plans/PLAN-MCP.md).
 - **Blog**: excepcion deliberada al modelo relacional: tabla generica pk/sk JSONB `blg_entities` (estilo DynamoDB). Ver [PLAN-BLOG.md](./functionalities/PLAN-BLOG.md) ("Tabla generica pk/sk").
 - **Consumo IA**: toda llamada paga registra en `ai_usage_events` (`AiUsageRecorder`).
 
