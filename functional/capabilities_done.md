@@ -26,6 +26,7 @@ Ultima revision: 2026-10-29. Solo lo que funciona end-to-end (backend + UI). Lo 
 |---|---|---|
 | Checklist semanal: categorias, template, semana creada desde template, puntaje al cerrar | Media | Semana sabado-viernes de 7 dias exactos, puntos HIGH=2/STANDARD=1 |
 | Tareas circunstanciales, modo Track/Edit, detalle por tarea | Alta | |
+| Arrastrar tareas (orden, prioridad, categoria) dentro del dia, y elegir sus dias al editar; en template y en modo Edit de la semana | Media | "Misma tarea" en otro dia = mismo nombre sin distinguir mayusculas. En la semana, los dias ya marcados no se tocan |
 | Bono de alta prioridad al cerrar semana (opcional, check en la confirmacion) | Baja | Dia con todas las HIGH completas: +2 por categoria con HIGH; suma tambien a points_possible |
 | Calendario Daily/Weekly/Monthly/Yearly con tareas puntuales y recurrentes, en la zona horaria del usuario | Alta | |
 | Sincronizacion tarea de calendario -> checklist semanal | Media | |

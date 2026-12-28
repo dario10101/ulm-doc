@@ -23,7 +23,7 @@ ulm-web (Vue SPA) --/api--> ulm-core (FastAPI) --> PostgreSQL
 ## Stack
 
 - **Backend**: Python 3.12, FastAPI, Pydantic v2, SQLAlchemy 2.0, Alembic, psycopg2, pytest, ruff.
-- **Frontend**: Vue 3 (`<script setup>`) + TypeScript, Vite 5 (fijado: Vite 8/rolldown rompe en Windows), Vue Router, Tailwind (colores por variables CSS), Vitest, eslint + prettier.
+- **Frontend**: Vue 3 (`<script setup>`) + TypeScript, Vite 5 (fijado: Vite 8/rolldown rompe en Windows), Vue Router, Tailwind (colores por variables CSS), SortableJS (arrastrar, via `v-sortable-tasks`), Vitest, eslint + prettier.
 - **Base**: PostgreSQL 16 en Docker local.
 - **IA**: OpenAI SDK (Responses API, `store=False`), `whisper-1` para voz. Catalogo cerrado de modelos en `app/services/ai_models.py`. Sin LangChain.
 - **CI**: GitHub Actions en core (lint, tests SQLite, job Postgres con migraciones ida y vuelta + `check_db_names`) y web (lint, typecheck, vitest).

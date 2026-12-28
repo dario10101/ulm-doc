@@ -12,8 +12,7 @@
 | F5 | Cambiar zona horaria del usuario (D19) | Decision de producto: preservar hora de pared o instante. |
 | F6 | `FilterPanel` con etiquetas que no filtran (D15) | UI que miente. |
 | F7 | Escala vertical del grafico de tendencia de peso configurable por usuario | Hoy fija en 60-80 kg (`Y_DOMAIN` en `WeightTrendPage.vue`); pesos fuera del rango se recortan al borde. Selector de escala en la propia pagina: arranca con una por defecto (derivada de sus datos) y la elegida queda guardada por usuario (parametro de usuario, no localStorage). |
-| F8 | Borrar una tarea multi-dia del template en todos sus dias (opcional) | Hoy borrar en un dia solo separa ese dia de la fila (`template_task_service.py`, `day` en DELETE). Agregar la opcion "borrar en todos los dias" al eliminar. |
-| F9 | Reordenar tareas (subir/bajar) en Manage template | Las tareas de template no tienen campo de orden (se muestran por creacion): requiere columna `position` + migracion. Evaluar si tambien en el checklist semanal (`ChecklistsPage.vue`, hoy orden fijo por estado). |
+| F8 | Borrar una tarea multi-dia del template en todos sus dias (opcional) | Al editar ya se puede quitar de varios dias a la vez (fila de dias), pero debe quedar al menos uno. Falta la opcion "borrar en todos los dias" al eliminar (hoy DELETE borra solo ese dia). |
 
 ## Ideas
 
